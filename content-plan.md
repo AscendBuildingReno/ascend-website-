@@ -25,24 +25,24 @@ Two posts a week (from 1 Dec 2026):
 - why-does-plaster-crack
 
 ## Ideas: Southport (Tuesday)
-1. Condensation and black mould on walls: what to fix before you redecorate
-2. Repairing old lath and plaster walls in Victorian and Edwardian homes
-3. Exterior masonry paint for seaside homes: what holds up to wind and salty air
-4. Holiday let or rental changeover: a quick redecorating checklist
-5. Artex ceilings in older homes: skim over or remove? (cover asbestos testing before any sanding)
-6. Wallpaper in bathrooms and kitchens: what works in humid rooms
-7. Selling your house: decorating jobs worth doing before you list it
-8. Restoring cornices and ceiling roses in Birkdale's Victorian houses: repair, recast or replace?
-9. Tall Victorian hallways and stairwells: how they're decorated safely (access towers, platforms)
-10. Bungalow refresh in Ainsdale and Formby: the best order to do the rooms in
-11. Painting over wallpaper: why it usually goes wrong, and what to do instead
-12. Moving into an older Southport house: decorating jobs to do before the furniture arrives
-13. Period woodwork: strip old gloss, or sand and repaint skirting boards and doors?
-14. Dementia-friendly colours for care homes and family homes: contrast, doors and handrails (check NHS and Alzheimer's Society guidance)
-15. Decorating an occupied rental flat: how a refresh works around tenants
-16. Coving, dado rails and picture rails: putting period details back into a modernised house
-17. Garden walls and outbuildings: painting brick and render after a coastal winter
-18. Hiring a painter and decorator: the questions to ask before you book
+1. Repairing old lath and plaster walls in Victorian and Edwardian homes
+2. Exterior masonry paint for seaside homes: what holds up to wind and salty air
+3. Holiday let or rental changeover: a quick redecorating checklist
+4. Artex ceilings in older homes: skim over or remove? (cover asbestos testing before any sanding)
+5. Wallpaper in bathrooms and kitchens: what works in humid rooms
+6. Selling your house: decorating jobs worth doing before you list it
+7. Restoring cornices and ceiling roses in Birkdale's Victorian houses: repair, recast or replace?
+8. Tall Victorian hallways and stairwells: how they're decorated safely (access towers, platforms)
+9. Bungalow refresh in Ainsdale and Formby: the best order to do the rooms in
+10. Painting over wallpaper: why it usually goes wrong, and what to do instead
+11. Moving into an older Southport house: decorating jobs to do before the furniture arrives
+12. Period woodwork: strip old gloss, or sand and repaint skirting boards and doors?
+13. Dementia-friendly colours for care homes and family homes: contrast, doors and handrails (check NHS and Alzheimer's Society guidance)
+14. Decorating an occupied rental flat: how a refresh works around tenants
+15. Coving, dado rails and picture rails: putting period details back into a modernised house
+16. Garden walls and outbuildings: painting brick and render after a coastal winter
+17. Hiring a painter and decorator: the questions to ask before you book
+18. Window reveals and sills after condensation: repairing and repainting them so they stay clean
 
 ## Ideas: Burnley (Thursday)
 1. Plastering after a new boiler is fitted: what's involved (real job: boiler wall)
@@ -68,3 +68,4 @@ These lists cover every Tuesday and Thursday from 1 Dec 2026 to 31 Mar 2027 (18 
 | Date | Day | Title | URL |
 | --- | --- | --- | --- |
 | 2026-11-26 | Thu | Do Old Walls Need Lining Paper Before Painting? | https://ascendbuildingrenovations.com/blog/lining-paper-before-painting-old-walls/ |
+| 2026-12-01 | Tue | Black Mould on Your Walls? Fix This Before You Redecorate | https://ascendbuildingrenovations.com/blog/black-mould-walls-before-decorating/ |
