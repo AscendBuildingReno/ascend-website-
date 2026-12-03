@@ -11,6 +11,23 @@ Two posts a week (from 1 Dec 2026):
 - Link to the matching service page, plus a call to action to /contact/ and 07417 424115.
 - Since 2 Dec 2026, the Southport list has handyman topics placed early to support the new /southport-handyman/ page. Any Southport post about small repairs, fixings or landlord repair lists links to it.
 
+## Fact-check rules (Matty, 3 Dec 2026: "make sure everything is fact checked, I do not want penalising from Google")
+Every post gets a fact-check pass before it's published. Each claim must rest on one of these:
+1. Company facts in claude/company-profile.md (project), such as credentials, coverage areas, quote terms and opening hours.
+2. Trade knowledge that's certain and widely agreed.
+3. An authoritative page opened in the same run and linked in the post: gov.uk, HSE, legislation.gov.uk, the Met Office, the council, or the paint or plaster maker's own data sheet.
+
+Anything with none of these is cut or reworded. In particular:
+- No made-up statistics or percentages ("80% of the time", "London is 30% dearer"), no "studies show", no market comparisons.
+- No prices unless Matty has given them. Don't copy prices from older posts; the price tables on the cost posts are waiting for his confirmation (3 Dec).
+- Product figures (minimum temperature, humidity, rain-safe and recoat times, mist-coat thinning, coverage) say "as the tin or data sheet says", unless the maker's data sheet was opened and is linked.
+- Fixed lines: fresh plaster usually takes 5–14 days to dry before painting. Asbestos can be in any building built or refurbished before 2000 (HSE).
+- No experience claims that can't be shown: no "we see this every week", "the job we get called about most", or "written on site". Only real portfolio projects are mentioned.
+- Business promises come only from the company profile: free quotes, an itemised quote within 24 hours of a visit, quotes valid 30 days, and payment due on completion unless agreed in writing. Never promise "no deposit", "no travel charge", lead times or guarantees unless Matty has said so.
+- Coverage towns come only from the company profile.
+- Work the maths out (areas, percentages) rather than estimating it.
+- Don't contradict existing posts or service pages. If they disagree, follow the company profile and flag it to Matty.
+
 ## Already published (before the plan)
 - best-months-to-paint-outside-lancashire
 - matt-eggshell-satin-gloss-paint-finishes
