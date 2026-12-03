@@ -66,22 +66,21 @@ Anything with none of these is cut or reworded. In particular:
 21. Window reveals and sills after condensation: repairing and repainting them so they stay clean
 
 ## Ideas: Burnley (Thursday)
-1. Plastering after a new boiler is fitted: what's involved (real job: boiler wall)
-2. Nicotine-stained walls and ceilings: how to cover them properly (real job: job12)
-3. Marble effect feature walls: what's involved (real job: job5)
-4. Patterned feature wallpaper: choosing it and hanging it right (real jobs: job8, job9)
-5. Damp patches on stone terraced houses: what to sort before redecorating
-6. Small terraced rooms: colour and finish choices that make them feel bigger
-7. Doing up a terraced house: the right order for plastering, decorating and flooring
-8. Selective licensing in Burnley: what it means for a rental's condition (check Burnley Council's own pages for the current rules)
-9. Steep terrace stairs: how landings and stairwells are decorated safely
-10. Ceiling repairs after a leak: patch it, or replace the plasterboard?
-11. Painting kitchen cupboards: the prep that makes it last
-12. Woodchip wallpaper: getting it off without wrecking the plaster
-13. New-build snagging: plaster and decorating defects to look for
-14. Extensions and garage conversions: plastering and decorating the new room
-15. Terraced house exteriors: sills, doors and fascias to sort before spring
-16. Shops and offices: decorating commercial premises out of hours
+1. Plastering after a new boiler is fitted: what's involved (real job: boiler wall. So far there's only a testimonial and no portfolio project; ask Matty for photos before using it)
+2. Marble effect feature walls: what's involved (real job: job5)
+3. Patterned feature wallpaper: choosing it and hanging it right (real jobs: job8, job9)
+4. Damp patches on stone terraced houses: what to sort before redecorating
+5. Small terraced rooms: colour and finish choices that make them feel bigger
+6. Doing up a terraced house: the right order for plastering, decorating and flooring
+7. Selective licensing in Burnley: what it means for a rental's condition (check Burnley Council's own pages for the current rules)
+8. Steep terrace stairs: how landings and stairwells are decorated safely
+9. Ceiling repairs after a leak: patch it, or replace the plasterboard?
+10. Painting kitchen cupboards: the prep that makes it last
+11. Woodchip wallpaper: getting it off without wrecking the plaster
+12. New-build snagging: plaster and decorating defects to look for
+13. Extensions and garage conversions: plastering and decorating the new room
+14. Terraced house exteriors: sills, doors and fascias to sort before spring
+15. Shops and offices: decorating commercial premises out of hours
 
 These lists cover every Tuesday and Thursday from 1 Dec 2026 to 31 Mar 2027 (18 Tuesdays, 17 Thursdays). The Southport list has 21 ideas, so the last few roll over. Use them in order unless a real job, the season or a reader question gives a better topic. Add new ideas at the end of each list.
 
@@ -90,3 +89,4 @@ These lists cover every Tuesday and Thursday from 1 Dec 2026 to 31 Mar 2027 (18 
 | --- | --- | --- | --- |
 | 2026-11-26 | Thu | Do Old Walls Need Lining Paper Before Painting? | https://ascendbuildingrenovations.com/blog/lining-paper-before-painting-old-walls/ |
 | 2026-12-01 | Tue | Black Mould on Your Walls? Fix This Before You Redecorate | https://ascendbuildingrenovations.com/blog/black-mould-walls-before-decorating/ |
+| 2026-12-03 | Thu | Nicotine-Stained Walls and Ceilings: How to Cover Them Properly | https://ascendbuildingrenovations.com/blog/nicotine-stained-walls-ceilings-how-to-cover/ |
