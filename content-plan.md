@@ -71,13 +71,12 @@ Anything with none of these is cut or reworded. In particular:
 5. Doing up a terraced house: the right order for plastering, decorating and flooring
 6. Selective licensing in Burnley: what it means for a rental's condition (check Burnley Council's own pages for the current rules)
 7. Steep terrace stairs: how landings and stairwells are decorated safely
-8. Ceiling repairs after a leak: patch it, or replace the plasterboard?
-9. Painting kitchen cupboards: the prep that makes it last
-10. Woodchip wallpaper: getting it off without wrecking the plaster
-11. New-build snagging: plaster and decorating defects to look for
-12. Extensions and garage conversions: plastering and decorating the new room
-13. Terraced house exteriors: sills, doors and fascias to sort before spring
-14. Shops and offices: decorating commercial premises out of hours
+8. Painting kitchen cupboards: the prep that makes it last
+9. Woodchip wallpaper: getting it off without wrecking the plaster
+10. New-build snagging: plaster and decorating defects to look for
+11. Extensions and garage conversions: plastering and decorating the new room
+12. Terraced house exteriors: sills, doors and fascias to sort before spring
+13. Shops and offices: decorating commercial premises out of hours
 
 These lists cover every Tuesday and Thursday from 1 Dec 2026 to 31 Mar 2027 (18 Tuesdays, 17 Thursdays). The Southport list had 21 ideas, so the last few roll over. Use them in order unless a real job, the season or a reader question gives a better topic. Add new ideas at the end of each list.
 
@@ -90,3 +89,4 @@ These lists cover every Tuesday and Thursday from 1 Dec 2026 to 31 Mar 2027 (18 
 | 2026-12-08 | Tue | Putting Up Shelves, Curtain Poles or a TV in an Older House: Which Fixings? | https://ascendbuildingrenovations.com/blog/shelves-curtain-poles-tv-fixings-older-walls/ |
 | 2026-12-10 | Thu | Patterned Feature Wallpaper: Choosing It and Hanging It Right | https://ascendbuildingrenovations.com/blog/patterned-wallpaper-feature-wall-choosing-hanging/ |
 | 2026-12-15 | Tue | Artex Ceilings: Skim Over, Board Over or Remove? | https://ascendbuildingrenovations.com/blog/artex-ceiling-skim-over-or-remove/ |
+| 2026-12-17 | Thu | Ceiling Repairs After a Leak: Patch It or Replace It? | https://ascendbuildingrenovations.com/blog/ceiling-repair-after-leak-patch-or-replace/ |
