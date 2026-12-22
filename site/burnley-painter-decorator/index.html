@@ -271,6 +271,13 @@ footer a{color:var(--gold);text-decoration:none;font-size:13px}
   .faq-section{padding:52px 20px}
   .faq-question{font-size:15px;padding:16px 0}
 }
+.gallery-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(240px,1fr));gap:16px;margin-top:32px}
+a.gallery-photo{display:block;position:relative;aspect-ratio:4/3;overflow:hidden;border:1px solid #e6e0cf;background:#f3efe4;text-decoration:none}
+a.gallery-photo img{width:100%;height:100%;object-fit:cover;display:block;transition:transform .4s ease}
+a.gallery-photo:hover img,a.gallery-photo:focus-visible img{transform:scale(1.05)}
+a.gallery-photo figcaption{position:absolute;left:0;right:0;bottom:0;background:linear-gradient(to top,rgba(0,0,0,.82),rgba(0,0,0,.55) 60%,rgba(0,0,0,0));padding:14px 14px 12px;color:#fff}
+a.gallery-photo figcaption strong{display:block;font-family:'Barlow Condensed',sans-serif;font-size:14px;font-weight:700;letter-spacing:.06em;text-transform:uppercase}
+a.gallery-photo figcaption span{display:block;font-size:12px;color:#e2ddd0;margin-top:3px;line-height:1.4}
 </style>
 <style>
 /* Mobile navigation toggle */
@@ -337,7 +344,7 @@ footer a{color:var(--gold);text-decoration:none;font-size:13px}
 <section class="hero">
   <div class="hero-inner">
     <div class="hero-tag">Burnley & East Lancashire</div>
-    <h1>Painter, Decorator<br>&amp; Plasterer<br><span>in Burnley</span></h1>
+    <h1>Painter &amp;<br>Decorator<br><span>in Burnley</span></h1>
     <p class="hero-sub">Local, qualified and reliable. Serving BB11, BB12, Padiham and surrounding areas. Free quotes. No fuss. Done properly.</p>
     <div class="hero-btns">
       <a href="#quote" class="btn-gold">Get a Free Quote</a>
@@ -433,6 +440,32 @@ footer a{color:var(--gold);text-decoration:none;font-size:13px}
       <div class="area-pill">Blackburn</div>
       <div class="area-pill">Clitheroe</div>
       <div class="area-pill">Colne</div>
+    </div>
+  </div>
+</section>
+
+<section style="background:var(--off-white)">
+  <div class="container">
+    <div class="section-label">Recent Work</div>
+    <h2>Recent Decorating Jobs in Burnley</h2>
+    <p>Real painting and decorating jobs from our portfolio, all photographed in Burnley and nearby. <a href="/portfolio/">See the before-and-after photos &rarr;</a></p>
+    <div class="gallery-grid">
+      <a class="gallery-photo" href="/portfolio/#read-burnley-kitchen-repaint">
+        <img src="/wp-content/uploads/2026/05/portfolio/job15-read-burnley-kitchen-repaint/after-blue-kitchen-walls.jpg" alt="Kitchen repainted from red to blue in Read, near Burnley" loading="lazy" width="1600" height="1200">
+        <figcaption><strong>Kitchen Repaint</strong><span>Read, near Burnley: red kitchen walls changed to blue</span></figcaption>
+      </a>
+      <a class="gallery-photo" href="/portfolio/">
+        <img src="/wp-content/uploads/2026/05/portfolio/job10-utility-room-hallway-repaint/after-hallway-grey-doors-frames.jpg" alt="Rear hallway doors and frames repainted in a Burnley home" loading="lazy" width="1000" height="1333">
+        <figcaption><strong>Hallway &amp; Woodwork</strong><span>Utility room and rear hallway fully prepped and repainted</span></figcaption>
+      </a>
+      <a class="gallery-photo" href="/portfolio/">
+        <img src="/wp-content/uploads/2026/05/portfolio/job12-tobacco-stained-property-stain-block-magnolia/after-ceiling-walls-stain-blocked-magnolia.jpg" alt="Nicotine-stained ceiling and walls sealed with stain block and painted magnolia in Burnley" loading="lazy" width="1000" height="1333">
+        <figcaption><strong>Nicotine Stains Covered</strong><span>Stain block primer, then two coats of vinyl matt magnolia</span></figcaption>
+      </a>
+      <a class="gallery-photo" href="/portfolio/">
+        <img src="/wp-content/uploads/2026/05/portfolio/job1-living-room-burnley/after-living-room-finished.jpg" alt="Living room stripped, re-plastered and redecorated in a Burnley terraced house" loading="lazy" width="1125" height="844">
+        <figcaption><strong>Living Room Redecorated</strong><span>Period terrace: stripped back, re-plastered and redecorated</span></figcaption>
+      </a>
     </div>
   </div>
 </section>
