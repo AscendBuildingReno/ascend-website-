@@ -49,19 +49,18 @@ Anything with none of these is cut or reworded. In particular:
 4. Landlord check-out repair lists: the small jobs to fix before re-letting a Southport rental (handyman, link /southport-handyman/)
 5. Wallpaper in bathrooms and kitchens: what works in humid rooms
 6. Selling your house: decorating jobs worth doing before you list it
-7. Re-sealing a bath or shower: signs it's due and why sealant goes black or peels (handyman, link /southport-handyman/)
-8. Restoring cornices and ceiling roses in Birkdale's Victorian houses: repair, recast or replace?
-9. Tall Victorian hallways and stairwells: how they're decorated safely (access towers, platforms)
-10. Bungalow refresh in Ainsdale and Formby: the best order to do the rooms in
-11. Painting over wallpaper: why it usually goes wrong, and what to do instead
-12. Moving into an older Southport house: decorating jobs to do before the furniture arrives
-13. Period woodwork: strip old gloss, or sand and repaint skirting boards and doors?
-14. Dementia-friendly colours for care homes and family homes: contrast, doors and handrails (check NHS and Alzheimer's Society guidance)
-15. Decorating an occupied rental flat: how a refresh works around tenants
-16. Coving, dado rails and picture rails: putting period details back into a modernised house
-17. Garden walls and outbuildings: painting brick and render after a coastal winter
-18. Hiring a painter and decorator: the questions to ask before you book
-19. Window reveals and sills after condensation: repairing and repainting them so they stay clean
+7. Restoring cornices and ceiling roses in Birkdale's Victorian houses: repair, recast or replace?
+8. Tall Victorian hallways and stairwells: how they're decorated safely (access towers, platforms)
+9. Bungalow refresh in Ainsdale and Formby: the best order to do the rooms in
+10. Painting over wallpaper: why it usually goes wrong, and what to do instead
+11. Moving into an older Southport house: decorating jobs to do before the furniture arrives
+12. Period woodwork: strip old gloss, or sand and repaint skirting boards and doors?
+13. Dementia-friendly colours for care homes and family homes: contrast, doors and handrails (check NHS and Alzheimer's Society guidance)
+14. Decorating an occupied rental flat: how a refresh works around tenants
+15. Coving, dado rails and picture rails: putting period details back into a modernised house
+16. Garden walls and outbuildings: painting brick and render after a coastal winter
+17. Hiring a painter and decorator: the questions to ask before you book
+18. Window reveals and sills after condensation: repairing and repainting them so they stay clean
 
 ## Ideas: Burnley (Thursday)
 1. Plastering after a new boiler is fitted: what's involved (real job: boiler wall. So far there's only a testimonial and no portfolio project; ask Matty for photos before using it)
@@ -90,3 +89,4 @@ These lists cover every Tuesday and Thursday from 1 Dec 2026 to 31 Mar 2027 (18 
 | 2026-12-10 | Thu | Patterned Feature Wallpaper: Choosing It and Hanging It Right | https://ascendbuildingrenovations.com/blog/patterned-wallpaper-feature-wall-choosing-hanging/ |
 | 2026-12-15 | Tue | Artex Ceilings: Skim Over, Board Over or Remove? | https://ascendbuildingrenovations.com/blog/artex-ceiling-skim-over-or-remove/ |
 | 2026-12-17 | Thu | Ceiling Repairs After a Leak: Patch It or Replace It? | https://ascendbuildingrenovations.com/blog/ceiling-repair-after-leak-patch-or-replace/ |
+| 2026-12-22 | Tue | Re-Sealing a Bath or Shower: When It's Due and Why Sealant Fails | https://ascendbuildingrenovations.com/blog/reseal-bath-shower-sealant-black-peeling/ |
