@@ -65,17 +65,18 @@ Anything with none of these is cut or reworded. In particular:
 ## Ideas: Burnley (Thursday)
 1. Plastering after a new boiler is fitted: what's involved (real job: boiler wall. So far there's only a testimonial and no portfolio project; ask Matty for photos before using it)
 2. Marble effect feature walls: what's involved (real job: job5. Skipped 10 Dec: ask Matty how he did it and with what products before writing, so the method is his, not guessed)
-3. Damp patches on stone terraced houses: what to sort before redecorating
+3. Damp patches on stone terraced houses: what to sort before redecorating (skipped 24 Dec: overlaps a lot with the black mould post, which already covers penetrating and rising damp. Only write it with a clearly different angle)
 4. Small terraced rooms: colour and finish choices that make them feel bigger
-5. Doing up a terraced house: the right order for plastering, decorating and flooring
-6. Selective licensing in Burnley: what it means for a rental's condition (check Burnley Council's own pages for the current rules)
-7. Steep terrace stairs: how landings and stairwells are decorated safely
-8. Painting kitchen cupboards: the prep that makes it last
-9. Woodchip wallpaper: getting it off without wrecking the plaster
-10. New-build snagging: plaster and decorating defects to look for
-11. Extensions and garage conversions: plastering and decorating the new room
-12. Terraced house exteriors: sills, doors and fascias to sort before spring
-13. Shops and offices: decorating commercial premises out of hours
+5. Selective licensing in Burnley: what it means for a rental's condition (check Burnley Council's own pages for the current rules)
+6. Steep terrace stairs: how landings and stairwells are decorated safely
+7. Painting kitchen cupboards: the prep that makes it last
+8. Woodchip wallpaper: getting it off without wrecking the plaster
+9. New-build snagging: plaster and decorating defects to look for
+10. Extensions and garage conversions: plastering and decorating the new room
+11. Terraced house exteriors: sills, doors and fascias to sort before spring
+12. Shops and offices: decorating commercial premises out of hours
+13. Painting a front door and frame: prep and paint that stands up to the weather (product figures only from a linked data sheet)
+14. Painting radiators and heating pipes: the prep and paint that stops flaking (product figures only from a linked data sheet)
 
 These lists cover every Tuesday and Thursday from 1 Dec 2026 to 31 Mar 2027 (18 Tuesdays, 17 Thursdays). The Southport list had 21 ideas, so the last few roll over. Use them in order unless a real job, the season or a reader question gives a better topic. Add new ideas at the end of each list.
 
@@ -90,3 +91,4 @@ These lists cover every Tuesday and Thursday from 1 Dec 2026 to 31 Mar 2027 (18 
 | 2026-12-15 | Tue | Artex Ceilings: Skim Over, Board Over or Remove? | https://ascendbuildingrenovations.com/blog/artex-ceiling-skim-over-or-remove/ |
 | 2026-12-17 | Thu | Ceiling Repairs After a Leak: Patch It or Replace It? | https://ascendbuildingrenovations.com/blog/ceiling-repair-after-leak-patch-or-replace/ |
 | 2026-12-22 | Tue | Re-Sealing a Bath or Shower: When It's Due and Why Sealant Fails | https://ascendbuildingrenovations.com/blog/reseal-bath-shower-sealant-black-peeling/ |
+| 2026-12-24 | Thu | Doing Up a Terraced House: What Order Do the Jobs Go In? | https://ascendbuildingrenovations.com/blog/terraced-house-renovation-order-plastering-decorating-flooring/ |
