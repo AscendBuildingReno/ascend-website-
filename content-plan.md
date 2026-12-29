@@ -45,22 +45,21 @@ Anything with none of these is cut or reworded. In particular:
 ## Ideas: Southport (Tuesday)
 1. Repairing old lath and plaster walls in Victorian and Edwardian homes (held back 8 Dec: these repairs often involve lime, which we don't do. Ask Matty what he does offer before writing it)
 2. Exterior masonry paint for seaside homes: what holds up to wind and salty air
-3. Holiday let or rental changeover: a quick redecorating checklist
-4. Landlord check-out repair lists: the small jobs to fix before re-letting a Southport rental (handyman, link /southport-handyman/)
-5. Wallpaper in bathrooms and kitchens: what works in humid rooms
-6. Selling your house: decorating jobs worth doing before you list it
-7. Restoring cornices and ceiling roses in Birkdale's Victorian houses: repair, recast or replace?
-8. Tall Victorian hallways and stairwells: how they're decorated safely (access towers, platforms)
-9. Bungalow refresh in Ainsdale and Formby: the best order to do the rooms in
-10. Painting over wallpaper: why it usually goes wrong, and what to do instead
-11. Moving into an older Southport house: decorating jobs to do before the furniture arrives
-12. Period woodwork: strip old gloss, or sand and repaint skirting boards and doors?
-13. Dementia-friendly colours for care homes and family homes: contrast, doors and handrails (check NHS and Alzheimer's Society guidance)
-14. Decorating an occupied rental flat: how a refresh works around tenants
-15. Coving, dado rails and picture rails: putting period details back into a modernised house
-16. Garden walls and outbuildings: painting brick and render after a coastal winter
-17. Hiring a painter and decorator: the questions to ask before you book
-18. Window reveals and sills after condensation: repairing and repainting them so they stay clean
+3. Holiday let or rental changeover: a quick redecorating checklist (29 Dec: the re-letting repair list post now covers rental changeovers. Only write this with a clearly different holiday-let angle)
+4. Wallpaper in bathrooms and kitchens: what works in humid rooms
+5. Selling your house: decorating jobs worth doing before you list it
+6. Restoring cornices and ceiling roses in Birkdale's Victorian houses: repair, recast or replace?
+7. Tall Victorian hallways and stairwells: how they're decorated safely (access towers, platforms)
+8. Bungalow refresh in Ainsdale and Formby: the best order to do the rooms in
+9. Painting over wallpaper: why it usually goes wrong, and what to do instead
+10. Moving into an older Southport house: decorating jobs to do before the furniture arrives
+11. Period woodwork: strip old gloss, or sand and repaint skirting boards and doors?
+12. Dementia-friendly colours for care homes and family homes: contrast, doors and handrails (check NHS and Alzheimer's Society guidance)
+13. Decorating an occupied rental flat: how a refresh works around tenants
+14. Coving, dado rails and picture rails: putting period details back into a modernised house
+15. Garden walls and outbuildings: painting brick and render after a coastal winter
+16. Hiring a painter and decorator: the questions to ask before you book
+17. Window reveals and sills after condensation: repairing and repainting them so they stay clean
 
 ## Ideas: Burnley (Thursday)
 1. Plastering after a new boiler is fitted: what's involved (real job: boiler wall. So far there's only a testimonial and no portfolio project; ask Matty for photos before using it)
@@ -92,3 +91,4 @@ These lists cover every Tuesday and Thursday from 1 Dec 2026 to 31 Mar 2027 (18 
 | 2026-12-17 | Thu | Ceiling Repairs After a Leak: Patch It or Replace It? | https://ascendbuildingrenovations.com/blog/ceiling-repair-after-leak-patch-or-replace/ |
 | 2026-12-22 | Tue | Re-Sealing a Bath or Shower: When It's Due and Why Sealant Fails | https://ascendbuildingrenovations.com/blog/reseal-bath-shower-sealant-black-peeling/ |
 | 2026-12-24 | Thu | Doing Up a Terraced House: What Order Do the Jobs Go In? | https://ascendbuildingrenovations.com/blog/terraced-house-renovation-order-plastering-decorating-flooring/ |
+| 2026-12-29 | Tue | Re-Letting a Rental: The Small Repairs to Fix Between Tenants | https://ascendbuildingrenovations.com/blog/landlord-repair-list-before-reletting-rental/ |
