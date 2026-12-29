@@ -237,6 +237,7 @@
     <div class="hero-btns">
       <a href="#quote" class="btn-gold">Get a Free Quote</a>
       <a href="tel:07417424115" class="btn-outline">Call 07417 424115</a>
+      <a href="https://wa.me/447417424115?text=Hi%2C%20I%27d%20like%20a%20quote%20for%20some%20handyman%20jobs%20in%20Southport." class="btn-outline btn-wa" target="_blank" rel="noopener">WhatsApp Us</a>
     </div>
   </div>
 </section>
@@ -426,6 +427,7 @@
         <h2 class="light">Get a Free Handyman Quote in Southport</h2>
         <p style="color:#aaa">Tell us what needs doing and Matthew will get back to you. Prefer to talk it through? Call now.</p>
         <a href="tel:07417424115" class="big-tel">07417 424115</a>
+        <br><a href="https://wa.me/447417424115?text=Hi%2C%20I%27d%20like%20a%20quote%20for%20some%20handyman%20jobs%20in%20Southport." class="wa-link" target="_blank" rel="noopener">Or WhatsApp us a photo of the job &rarr;</a>
         <p style="color:#666;font-size:13px;margin-top:12px">info@ascendbuildingrenovations.com</p>
       </div>
       <div>
@@ -437,8 +439,9 @@
           <input type="text" name="name" placeholder="e.g. John Smith" required>
           <label>Phone Number</label>
           <input type="tel" name="phone" placeholder="e.g. 07700 900000" required>
-          <label>Email Address</label>
-          <input type="email" name="email" placeholder="e.g. john@example.com">
+          <label>Area or Postcode</label>
+          <input type="text" name="area" placeholder="e.g. Birkdale or PR8" required>
+          <input type="hidden" name="lead_source" value="">
           <label>Type of Job</label>
           <select name="work_type">
             <option value="">Select job type...</option>
@@ -455,9 +458,7 @@
           <label>What Needs Doing?</label>
           <textarea name="message" placeholder="List the jobs, where the property is and when suits you..."></textarea>
           <div class="hp-field" aria-hidden="true"><label>Leave this field blank</label><input type="text" name="website" tabindex="-1" autocomplete="off"></div>
-          <label>Spam Check — What is 4 + 3?</label>
-          <input type="number" name="math_answer" placeholder="Type your answer" required>
-          <label class="gdpr-consent"><input type="checkbox" name="gdpr_consent" value="yes" required><span>I agree for Ascend Building Renovations Ltd to contact me about my enquiry. We'll never share your details with third parties. See our <a href="/privacy-policy/">Privacy Policy</a>.</span></label>
+          <p class="form-privacy">We'll only use your details to reply about this job. See our <a href="/privacy-policy/">Privacy Policy</a>.</p>
           <button type="submit" class="submit-btn">Send My Enquiry →</button>
         </form>
         <div class="form-success" hidden role="status" aria-live="polite">
@@ -482,6 +483,16 @@
   <p style="margin-top:12px;font-size:13px;color:#aaa">Wellfield Drive, Burnley, BB12 0HS, England · Covering Southport &amp; the West Lancashire coast</p>
 </footer>
 
-<script src="/loc-pages.js"></script>
+<script src="/loc-pages.js"></script><style>
+.btn-wa{border-color:#25D366!important;color:#fff}
+.btn-wa:hover{background:#25D366!important;color:#111!important}
+.wa-link{display:inline-block;margin-top:14px;color:#25D366;font-weight:600;text-decoration:none;font-size:16px}
+.wa-float{position:fixed;right:16px;bottom:16px;z-index:999;background:#25D366;color:#fff;border-radius:50px;padding:12px 18px;font-family:'Barlow',sans-serif;font-weight:700;font-size:15px;text-decoration:none;box-shadow:0 4px 14px rgba(0,0,0,.35);display:flex;align-items:center;gap:8px}
+.wa-float svg{width:22px;height:22px;fill:#fff}
+.form-privacy{font-size:13px;color:#999;line-height:1.5;margin:4px 0 16px}
+.form-privacy a{color:var(--gold)}
+</style>
+<a href="https://wa.me/447417424115?text=Hi%2C%20I%27d%20like%20a%20quote%20for%20some%20handyman%20jobs%20in%20Southport." class="wa-float" target="_blank" rel="noopener" aria-label="WhatsApp Ascend Building Renovations"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm0 18.2c-1.5 0-3-.4-4.3-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.3-.4.3-.4.7-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2c0 1.3.9 2.5 1 2.7.1.2 1.8 2.8 4.4 3.9 1.6.7 2.3.8 3.1.6.5-.1 1.5-.6 1.7-1.2.2-.6.2-1.1.1-1.2l-.4-.2z"/></svg><span>WhatsApp</span></a>
+<script src="/lead-tools.js"></script>
 </body>
 </html>

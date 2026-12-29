@@ -67,7 +67,7 @@
       headers: { 'Content-Type': 'application/x-www-form-urlencoded' },
       body: new URLSearchParams(new FormData(form)).toString()
     })
-      .then(function (res) { if (res.ok) { showSuccess(); } else { throw new Error('bad'); } })
+      .then(function (res) { if (res.ok) { if (window.ascendTrack) window.ascendTrack('form'); showSuccess(); } else { throw new Error('bad'); } })
       .catch(function () {
         if (btn) { btn.disabled = false; btn.innerHTML = 'Send My Enquiry →'; }
         alert('Sorry, something went wrong sending your enquiry. Please call 07417 424115.');
