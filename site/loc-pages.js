@@ -37,7 +37,7 @@
   }
 
   /* Netlify form AJAX submission with honeypot + math spam check */
-  var form = document.querySelector('form[data-netlify]');
+  var form = document.querySelector('form[name^="contact-"]');
   if (!form) return;
   var success = document.querySelector('.form-success');
   var btn = form.querySelector('button[type="submit"]');
