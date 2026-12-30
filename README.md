@@ -3,6 +3,8 @@
 Live site: https://ascendbuildingrenovations.com (Netlify project `ascendbuildingrenovationsltd`)
 
 - `site/`: the website exactly as published. Plain HTML, CSS and JS with no build step.
+- `site/site.css`: shared fonts, menu, contact bar, colours and card layout. Loads last on every page. The menu, footer and contact bar HTML are copied into each page, so change them on every page together.
+- `site/_headers`: browser caching. Give a replaced photo a new file name.
 - `netlify.toml`: tells Netlify to publish `site/`.
 
 ## How changes go live (fully automatic, Matty's choice on 24 Nov 2026)
