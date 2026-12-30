@@ -155,3 +155,7 @@ footer p,footer p[style]{color:#b0b0b0!important}
 section .inline-cta a.btn-black{color:#fff;text-decoration:none}
 .content-section a:not([class]){color:var(--gold-text)}
 .lb-loc{color:var(--gold-text)}
+.hero-btns .btn-black{background:var(--black);color:#fff;padding:14px 28px;font-family:'Barlow Condensed','Barlow Condensed Fallback',sans-serif;font-weight:700;font-size:15px;letter-spacing:.08em;text-transform:uppercase;text-decoration:none;display:inline-block}
+.key-figure.key-figure p a:not([class]){color:var(--gold)}
+/* The brand font only has capitals. Saying so keeps the stand-in font the same width, so headlines don't rewrap as the page loads */
+h1{text-transform:uppercase}
