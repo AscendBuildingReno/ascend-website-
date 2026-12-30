@@ -1,11 +1,11 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
-  <url><loc>https://ascendbuildingrenovations.com/</loc><changefreq>weekly</changefreq><priority>1.0</priority></url>
-  <url><loc>https://ascendbuildingrenovations.com/about/</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
-  <url><loc>https://ascendbuildingrenovations.com/services/</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://ascendbuildingrenovations.com/</loc><lastmod>2026-12-30</lastmod><changefreq>weekly</changefreq><priority>1.0</priority></url>
+  <url><loc>https://ascendbuildingrenovations.com/about/</loc><lastmod>2026-12-30</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://ascendbuildingrenovations.com/services/</loc><lastmod>2026-12-30</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
   <url>
     <loc>https://ascendbuildingrenovations.com/portfolio/</loc>
-    <lastmod>2026-11-20</lastmod>
+    <lastmod>2026-12-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.9</priority>
     <image:image>
@@ -159,25 +159,24 @@
       <image:caption>After: kitchen window wall repainted from red to blue in Read, near Burnley</image:caption>
     </image:image>
   </url>
-  <url><loc>https://ascendbuildingrenovations.com/contact/</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
-  <url><loc>https://ascendbuildingrenovations.com/interior-painting-decorating/</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
-  <url><loc>https://ascendbuildingrenovations.com/exterior-painting-decorating/</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
-  <url><loc>https://ascendbuildingrenovations.com/plastering-wall-repairs/</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
-  <url><loc>https://ascendbuildingrenovations.com/plasterboard-ceilings-structural-prep/</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
-  <url><loc>https://ascendbuildingrenovations.com/damp-mould-affected-wall-repairs/</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
-  <url><loc>https://ascendbuildingrenovations.com/property-refresh-maintenance-decorating/</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
-  <url><loc>https://ascendbuildingrenovations.com/burnley-painter-decorator/</loc><lastmod>2026-12-04</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
-  <url><loc>https://ascendbuildingrenovations.com/burnley-plasterer/</loc><lastmod>2026-12-04</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
-  <url><loc>https://ascendbuildingrenovations.com/burnley-wallpapering-feature-walls/</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
-  <url><loc>https://ascendbuildingrenovations.com/burnley-skimming-services/</loc><lastmod>2026-12-04</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
-  <url><loc>https://ascendbuildingrenovations.com/southport-painter-decorator/</loc><lastmod>2026-12-02</lastmod><changefreq>monthly</changefreq><priority>0.9</priority></url>
-  <url><loc>https://ascendbuildingrenovations.com/southport-plasterer/</loc><lastmod>2026-12-04</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
-  <url><loc>https://ascendbuildingrenovations.com/southport-wallpapering-feature-walls/</loc><lastmod>2026-08-13</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
-  <url><loc>https://ascendbuildingrenovations.com/southport-property-refresh/</loc><lastmod>2026-08-13</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
-  <url><loc>https://ascendbuildingrenovations.com/southport-handyman/</loc><lastmod>2026-12-02</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
-  <url><loc>https://ascendbuildingrenovations.com/landlord-decorating-property-refresh/</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
-  <url><loc>https://ascendbuildingrenovations.com/privacy-policy/</loc><changefreq>yearly</changefreq><priority>0.3</priority></url>
-  <url><loc>https://ascendbuildingrenovations.com/blog/</loc><lastmod>2026-12-22</lastmod><changefreq>weekly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://ascendbuildingrenovations.com/contact/</loc><lastmod>2026-12-30</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://ascendbuildingrenovations.com/interior-painting-decorating/</loc><lastmod>2026-12-30</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://ascendbuildingrenovations.com/exterior-painting-decorating/</loc><lastmod>2026-12-30</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://ascendbuildingrenovations.com/plastering-wall-repairs/</loc><lastmod>2026-12-30</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://ascendbuildingrenovations.com/plasterboard-ceilings-structural-prep/</loc><lastmod>2026-12-30</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://ascendbuildingrenovations.com/damp-mould-affected-wall-repairs/</loc><lastmod>2026-12-30</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://ascendbuildingrenovations.com/property-refresh-maintenance-decorating/</loc><lastmod>2026-12-30</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://ascendbuildingrenovations.com/burnley-painter-decorator/</loc><lastmod>2026-12-30</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://ascendbuildingrenovations.com/burnley-plasterer/</loc><lastmod>2026-12-30</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://ascendbuildingrenovations.com/burnley-wallpapering-feature-walls/</loc><lastmod>2026-12-30</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://ascendbuildingrenovations.com/burnley-skimming-services/</loc><lastmod>2026-12-30</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://ascendbuildingrenovations.com/southport-painter-decorator/</loc><lastmod>2026-12-30</lastmod><changefreq>monthly</changefreq><priority>0.9</priority></url>
+  <url><loc>https://ascendbuildingrenovations.com/southport-plasterer/</loc><lastmod>2026-12-30</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://ascendbuildingrenovations.com/southport-wallpapering-feature-walls/</loc><lastmod>2026-12-30</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://ascendbuildingrenovations.com/southport-property-refresh/</loc><lastmod>2026-12-30</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://ascendbuildingrenovations.com/southport-handyman/</loc><lastmod>2026-12-30</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://ascendbuildingrenovations.com/landlord-decorating-property-refresh/</loc><lastmod>2026-12-30</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://ascendbuildingrenovations.com/blog/</loc><lastmod>2026-12-30</lastmod><changefreq>weekly</changefreq><priority>0.7</priority></url>
   <url>
     <loc>https://ascendbuildingrenovations.com/blog/cost-to-plaster-a-room/</loc>
     <lastmod>2026-12-30</lastmod>
@@ -213,7 +212,7 @@
   </url>
   <url>
     <loc>https://ascendbuildingrenovations.com/blog/what-happens-when-we-skim-a-ceiling/</loc>
-    <lastmod>2026-12-03</lastmod>
+    <lastmod>2026-12-30</lastmod>
     <changefreq>yearly</changefreq>
     <priority>0.8</priority>
     <image:image>
@@ -235,7 +234,7 @@
   </url>
   <url>
     <loc>https://ascendbuildingrenovations.com/blog/how-long-before-painting-new-plaster/</loc>
-    <lastmod>2026-12-03</lastmod>
+    <lastmod>2026-12-30</lastmod>
     <changefreq>yearly</changefreq>
     <priority>0.8</priority>
   </url>
@@ -306,7 +305,7 @@
   </url>
   <url>
     <loc>https://ascendbuildingrenovations.com/blog/patterned-wallpaper-feature-wall-choosing-hanging/</loc>
-    <lastmod>2026-12-10</lastmod>
+    <lastmod>2026-12-30</lastmod>
     <changefreq>yearly</changefreq>
     <priority>0.8</priority>
   </url>
