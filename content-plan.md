@@ -19,7 +19,7 @@ Every post gets a fact-check pass before it's published. Each claim must rest on
 
 Anything with none of these is cut or reworded. In particular:
 - No made-up statistics or percentages ("80% of the time", "London is 30% dearer"), no "studies show", no market comparisons.
-- No prices unless Matty has given them. Don't copy prices from older posts; the price tables on the cost posts are waiting for his confirmation (3 Dec).
+- No prices unless Matty has given them. The old price tables were taken down on 30 Dec because he hadn't confirmed them. Explain what affects the cost instead.
 - Product figures (minimum temperature, humidity, rain-safe and recoat times, mist-coat thinning, coverage) say "as the tin or data sheet says", unless the maker's data sheet was opened and is linked.
 - Fixed lines: fresh plaster usually takes 5–14 days to dry before painting. Asbestos can be in any building built or refurbished before 2000 (HSE).
 - No experience claims that can't be shown: no "we see this every week", "the job we get called about most", or "written on site". Only real portfolio projects are mentioned.
